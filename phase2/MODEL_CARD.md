@@ -118,3 +118,10 @@ Original Phase1 accuracy/macro-F1 criteria were not met on its closed test. Thes
 ## V3.1 research addendum — 19 November 2026
 
 The optional [V3.1 comparison](research/v31/MODEL_CARD.md) adds an externally trained generation detector at raw cutoff 4.25, alongside Swin at .99 and unchanged local flags. The original three-model test measurements in this card remain fixed. V3.1 development accuracy is 88.89% on 72 reused additional images; this is not an independent test or a replacement for the original criteria. Its cached CSI validation decisions equal the original baseline. A user-provided Windows JSON records a successful known-image portal check. New live V3.1 cohort timing and an untouched holdout are not claimed. Source/runtime/model credit and the original failed V3 gate remain explicit in the linked research records.
+
+## Phase 2 feedback update - 1 December 2026
+
+We completed a signed 30-case training-mask review (28 no problem found, two uncertain), a paired ORT/OpenVINO CPU benchmark and explicitly post-evaluation detection, Dice and latency criteria. The original closed tests, models and thresholds remain unchanged. See [feedback evidence](feedback/20261201/README.md).
+
+New ORT p95 is1031.15ms (fails the provisional1000ms goal); OpenVINO976.31ms separately passes. Original detector recall50.53% fails>=80%; pooled Dice97.01% passes>=90%. All criteria were added after original evaluation. Original-runtime/service selection and NO-GO remain. Conditions and comparison limits appear in the linked evidence.
+

@@ -41,3 +41,8 @@ See the [Phase2 source and reproduction map](phase2/README.md), [verified result
 ## V3.1 research extension and Windows portal
 
 [Research source, development evidence and model credit](phase2/research/v31/README.md) and [local portal instructions](phase2/research/v31/RUN_LOCAL.md) now accompany the frozen Phase 2 system. The supplemental detector is externally trained, not a team-trained checkpoint. V3.1 is validation-selected; the original closed-test results above remain unchanged. Its known-image Windows smoke result is integration evidence, not a new performance evaluation.
+
+## Phase 2 feedback update - 1 December 2026
+
+We completed a signed 30-case training-mask review (28 no problem found, two uncertain), a paired ORT/OpenVINO CPU benchmark and explicitly post-evaluation detection, Dice and latency criteria. The original closed tests, models and thresholds remain unchanged. See [feedback evidence](phase2/feedback/20261201/README.md).
+

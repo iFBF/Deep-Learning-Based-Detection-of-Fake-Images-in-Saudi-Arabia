@@ -36,3 +36,8 @@ Private inputs, pixel/box annotations, per-image predictions, failure-gallery ph
 ## V3.1 development extension, 19 November 2026
 
 See [research/v31](research/v31/README.md) for the separately frozen two-detector generation policy, negative V2/V3 findings, adaptive validation threshold selection and working Windows comparison portal. Original M4/M5 models and the fixed evaluation are preserved. The three-member M4/M5/M8 scope is unchanged. No new original-test inference or automatic-authenticity approval is claimed.
+
+## Phase 2 feedback update - 1 December 2026
+
+We completed a signed 30-case training-mask review (28 no problem found, two uncertain), a paired ORT/OpenVINO CPU benchmark and explicitly post-evaluation detection, Dice and latency criteria. The original closed tests, models and thresholds remain unchanged. See [feedback evidence](feedback/20261201/README.md).
+

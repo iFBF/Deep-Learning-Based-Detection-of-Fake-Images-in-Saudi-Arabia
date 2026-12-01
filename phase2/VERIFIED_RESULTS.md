@@ -34,3 +34,8 @@ Primary AP is scored in640 letterbox input coordinates before clipping; secondar
 The original Phase1 criteria remain accuracy≥90% and macro-F1≥90%; its corrected primary test reached68.60% and65.72%, respectively. Phase2 image referral is a different target and does not replace those criteria. Preliminary verdict: **NO-GO for automatic authenticity decisions; human-review research demonstration only**. No Saudi operational-performance claim is supported. The final presentation must defend the verdict, failure gallery and model card.
 
 Release: `real-abshar-m8-fbaa1c95818d`. Final protocol: `bcd076d95a56df90797e0c2c6946da430378159d3fb8ba45fd687b764b3672e7`.
+
+## Phase 2 feedback update - 1 December 2026
+
+We completed a signed 30-case training-mask review (28 no problem found, two uncertain), a paired ORT/OpenVINO CPU benchmark and explicitly post-evaluation detection, Dice and latency criteria. The original closed tests, models and thresholds remain unchanged. See [feedback evidence](feedback/20261201/README.md).
+

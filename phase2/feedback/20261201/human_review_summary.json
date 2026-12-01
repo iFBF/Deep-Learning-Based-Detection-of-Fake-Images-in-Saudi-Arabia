@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-01",
+  "split": "train",
+  "cases": 30,
+  "distinct_families": 30,
+  "strata": {
+    "small": 8,
+    "medium": 8,
+    "large": 8,
+    "pristine": 6
+  },
+  "no_problem_found": 28,
+  "confirmed_problems": 0,
+  "uncertain": 2,
+  "signature_type": "typed-name attestation",
+  "receipt_status": "Signed personal review retained in the private course submission",
+  "scope": "Post-training visual annotation review. Two uncertain editing boundaries need pristine comparison. No target or original test changed.",
+  "test_pixels_read": false
+}

@@ -1,0 +1,17 @@
+{
+  "images": 126,
+  "maximum_classifier_fake_score_abs_error": 4.098732360562074e-07,
+  "classifier_label_agreement": 1.0,
+  "review_decision_agreement": 1.0,
+  "native_mask_pixel_agreement": 0.9999998909477945,
+  "detector_box_agreement": 1.0,
+  "box_matching": "Frozen export_metrics.match_detections: IoU >=0.99, score error <=0.001",
+  "checks": {
+    "fake_score_error_le_1e_minus4": true,
+    "classifier_labels_ge_99percent": true,
+    "review_decisions_all_equal": true,
+    "mask_pixels_ge_99_9percent": true,
+    "boxes_ge_99percent": true
+  },
+  "all_checks_passed": true
+}
